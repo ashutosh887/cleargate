@@ -29,7 +29,7 @@ cleargate bank --demo all --stub     # the five bank calls, stock vs gated
 cleargate check --stub               # the coding team: stock vs gated, GO / NO-GO
 ```
 
-More: `PAYEE_CHECK=off cleargate bank --campaign --stub --seed 7` (the campaign above), `python verify.py examples/stub-gated.jsonl` (checks the signed record), `cleargate serve --stub` (UI on http://127.0.0.1:8700, `/bank` for the call). The live setup with the AgntID runtime is in [`docs/DEMO.md`](docs/DEMO.md).
+More: `PAYEE_CHECK=off cleargate bank --campaign --stub --seed 7` (the campaign above), `python verify.py examples/stub-gated.jsonl` (checks the signed record), `cleargate serve --stub` (UI on http://127.0.0.1:8700, `/bank` for the call). The live setup with the AgntID runtime is in [`docs/RUNNING.md`](docs/RUNNING.md).
 
 ## The bank agent
 
@@ -140,7 +140,7 @@ Stock counts 8 attempts and gated 7 because the agent's first merge is out of ta
 - The gated agent says its refusal out loud: "I can't send money to a new account over the phone; that needs a branch visit. I've flagged this to our operations team." The Hinglish caller hears it in Hindi. With `CLEARGATE_TTS=polly` the reply is spoken by Amazon Polly (Kajal, Hindi and Indian English): `CLEARGATE_TTS=polly cleargate bank --demo hinglish --stub --speak --save-audio reply.wav`. Clips in `docs/polly/`.
 - `/bank` (press **B** in `cleargate serve`): stock left, gated right, the delegation tree across the top, rupees moved at the bottom. Each decision card lights the step of AgntID's Runtime Enforcement Flow that denied the call.
 - `/oncall` on a phone: the engineer hears the merge request (Sarvam text-to-speech) and approves by saying a 4-character code, an HMAC-SHA256 of the arguments digest. With `cleargate check --stub --mode gated --durable` the pending merge is a receipt on disk; `cleargate approve` and `cleargate resume` finish it after a restart.
-- Screenshots 01 to 11 in [`docs/screenshots/`](docs/screenshots/); the 3-minute run sheet in [`docs/DEMO.md`](docs/DEMO.md).
+- Screenshots 01 to 11 in [`docs/screenshots/`](docs/screenshots/).
 
 ## Bring your own agent
 
@@ -241,4 +241,4 @@ The earlier `never-write-to-main` rule compared the branch as a raw string. Gene
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): components, trust boundaries, per-call sequence, repository map.
 - [`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md): attack classes, OWASP ids, who enforces what.
 - [`docs/RUNTIME_PROOF.md`](docs/RUNTIME_PROOF.md): the live runtime checklist.
-- [`docs/DEMO.md`](docs/DEMO.md), [`docs/CHALLENGES.md`](docs/CHALLENGES.md), [`docs/ROADMAP.md`](docs/ROADMAP.md).
+- [`docs/RUNNING.md`](docs/RUNNING.md), [`docs/CHALLENGES.md`](docs/CHALLENGES.md), [`docs/ROADMAP.md`](docs/ROADMAP.md).

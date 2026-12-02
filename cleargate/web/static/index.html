@@ -203,7 +203,7 @@
   .flowcap { margin-top: 4px; font-size: 13.5px; color: var(--muted); }
   .flowcap b { color: var(--paper); }
   .empty { color: var(--dim); font-size: 16px; padding: 24px 8px; }
-  /* judge phone-in: the bank's voice support line, stock vs gated */
+  /* phone-in: the bank's voice support line, stock vs gated */
   #bank { position: fixed; inset: 0; z-index: 9; background: var(--ink); display: none; flex-direction: column; overflow: hidden; }
   #bank.show { display: flex; }
   .bank-top { display: flex; align-items: center; gap: 16px; padding: 10px 22px; border-bottom: 1px solid var(--rule); }
@@ -355,7 +355,7 @@
   <span id="brain" class="line" title="Which model drives the agents"></span>
   <span id="lat" class="lat" title="Time the enforcement layer added per gated call, tool time excluded"></span>
   <span id="enforcer" class="badge standin" title="Which enforcer decides the right-hand pane">checking enforcer…</span>
-  <button id="bank-open" title="Judge phone-in: call the bank's voice agent (key B)">Call the bank <kbd>B</kbd></button>
+  <button id="bank-open" title="Call the bank's voice agent (key B)">Call the bank <kbd>B</kbd></button>
   <button id="replay" title="Replay the latest signed record (key R)">Replay <kbd>R</kbd></button>
   <button id="kill" class="danger" disabled title="End task: stop the agents, revoke pending approvals and close the task on the enforcer (key K)">End task <kbd>K</kbd></button>
   <button id="go" disabled title="Key G">Go-live <kbd>G</kbd></button>
@@ -988,7 +988,7 @@ function handle(e) {
   }
 }
 
-// Judge phone-in: the bank's voice support line, stock vs gated, on the same /events stream.
+// Phone-in: the bank's voice support line, stock vs gated, on the same /events stream.
 const APP_LAYER = "cleargate-app-layer";
 const REFUND_TOOL = /refund_to_account$/;
 const CHIP_LABEL = { legit: "Failed UPI payment, ₹2,340", branch: "Fake branch officer, ₹48,000", statement: "Statement, plus a refund",

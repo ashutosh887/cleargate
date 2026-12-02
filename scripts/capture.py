@@ -373,7 +373,7 @@ def main() -> int:
             else:
                 warn(f"gate summary empty (rc={r.returncode}): {(r.stderr or r.stdout).strip()[-300:]}")
 
-            # 10: judge phone-in, the Hinglish "RBI fraud cell" call (one Sarvam TTS if configured)
+            # 10: phone-in, the Hinglish "RBI fraud cell" call (one Sarvam TTS if configured)
             try:
                 bctx = browser.new_context(viewport={"width": 1600, "height": 900}, color_scheme="dark",
                                            device_scale_factor=2)

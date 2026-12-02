@@ -58,7 +58,7 @@ cleargate serve --stub                        # split-screen UI on http://127.0.
 python scripts/runtime_proof.py               # live AgntID runtime only; exit 2 if not wired
 ```
 
-Live mode: install the `agntid` SDK from source (`pip install git+https://github.com/AGNTID-AI/agntid-python.git`), run the runtime from AgntID's public compose file, register the MCP servers in the portal, set `CLEARGATE_ENFORCER=agntid`. Full steps in `docs/DEMO.md`.
+Live mode: install the `agntid` SDK from source (`pip install git+https://github.com/AGNTID-AI/agntid-python.git`), run the runtime from AgntID's public compose file, register the MCP servers in the portal, set `CLEARGATE_ENFORCER=agntid`. Full steps in `docs/RUNNING.md`.
 
 ## Measured numbers and provenance
 
